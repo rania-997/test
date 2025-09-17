@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My proto</title>
+    <link rel="stylesheet" href="./style.css"/>
+    <style>
+    </style>
+  </head>
+  <body>
+    <div class="hint">
+      <div onclick="remove(event)">x</div>
+      <p><code>Win + Enter</code>: Spawn new terminal</p>
+      <p><code>Win + q</code>: Kill focused terminal</p>
+      <p><code>Win + h,j,k,l</code>: Navigate between terminals</p>
+    </div>
+    <main id="workSpace">
+    </main>
+  </body>
+  <script src="script.js"> </script>
+  <script>
+    function remove(e) {
+      e.target.parentElement.remove()
+    }
+  </script>
+</html>
